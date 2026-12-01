@@ -1,1 +1,8 @@
 node_modules
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
